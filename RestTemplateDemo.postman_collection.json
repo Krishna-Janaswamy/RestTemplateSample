@@ -1,0 +1,263 @@
+{
+  "info": {
+    "_postman_id": "2b8dbeb4-5a57-4ad2-8b95-4cd0fa6b7a01",
+    "name": "RestTemplate Demo",
+    "description": "Postman collection for the Spring Boot RestTemplate example project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET - getForObject",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/get-for-object/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "get-for-object",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - getForEntity",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/get-for-entity/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "get-for-entity",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST - postForObject",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1,\n  \"title\": \"New title\",\n  \"body\": \"New body\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/post-for-object",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "post-for-object"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST - postForEntity",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1,\n  \"title\": \"New title\",\n  \"body\": \"New body\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/post-for-entity",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "post-for-entity"
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT - put",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1,\n  \"title\": \"Updated title\",\n  \"body\": \"Updated body\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/put/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "put",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE - delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/delete/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "delete",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - exchange",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/exchange/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "exchange",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - exchangeList",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/exchange-list?userId={{userId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "exchange-list"
+          ],
+          "query": [
+            {
+              "key": "userId",
+              "value": "{{userId}}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - execute",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/execute/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "execute",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - requestEntity",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/request-entity/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "request-entity",
+            "{{postId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET - mapVariables",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/rest-template/map-variables/{{postId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "rest-template",
+            "map-variables",
+            "{{postId}}"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "postId",
+      "value": "1"
+    },
+    {
+      "key": "userId",
+      "value": "1"
+    }
+  ]
+}
