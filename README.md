@@ -72,4 +72,19 @@ curl -X DELETE http://localhost:8080/api/rest-template/delete/1
 - `exchange` is useful when you need headers, HTTP method control, or generic response types.
 - `execute` is the lowest-level API and gives full control over the request and response.
 - Import [RestTemplateDemo.postman_collection.json](/Users/krishnajanaswamy/Documents/BackendProjects/RestTemplate/RestTemplateDemo.postman_collection.json) into Postman to test every endpoint quickly.
-# RestTemplateSample
+
+## Advantages of RestTemplate
+
+- Simple and easy to learn for basic HTTP calls.
+- Good for synchronous request-response communication.
+- Supports common HTTP methods like `GET`, `POST`, `PUT`, and `DELETE`.
+- `exchange()` gives better control over headers, request body, and response type.
+- Easy to integrate in traditional Spring and Spring Boot applications.
+
+## Limitations of RestTemplate
+
+- It is a blocking client, so each request waits until the response comes back.
+- Not ideal for high-concurrency or reactive applications.
+- Spring recommends `WebClient` for newer applications and advanced use cases.
+- Handling complex generic responses can be more verbose.
+- Less flexible than `WebClient` for streaming and non-blocking communication.
